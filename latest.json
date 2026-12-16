@@ -1,0 +1,34 @@
+{
+  "app": "editor",
+  "version": "1.2.0",
+  "files": {
+    "mac-arm64": {
+      "name": "editor-1.2.0-mac-arm64.bin",
+      "parts": [
+        "editor-1.2.0-mac-arm64.bin.001",
+        "editor-1.2.0-mac-arm64.bin.002",
+        "editor-1.2.0-mac-arm64.bin.003"
+      ],
+      "size": 117903453
+    },
+    "mac-x64": {
+      "name": "editor-1.2.0-mac-x64.bin",
+      "parts": [
+        "editor-1.2.0-mac-x64.bin.001",
+        "editor-1.2.0-mac-x64.bin.002",
+        "editor-1.2.0-mac-x64.bin.003"
+      ],
+      "size": 122047797
+    },
+    "win-x64": {
+      "name": "editor-1.2.0-win-x64.bin",
+      "parts": [
+        "editor-1.2.0-win-x64.bin.001",
+        "editor-1.2.0-win-x64.bin.002",
+        "editor-1.2.0-win-x64.bin.003"
+      ],
+      "size": 109972764
+    }
+  },
+  "publishedAt": "2026-12-16T23:45:02.123Z"
+}
