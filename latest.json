@@ -1,0 +1,25 @@
+{
+  "app": "monitor",
+  "version": "2.4.0",
+  "files": {
+    "mac-arm64": {
+      "name": "monitor-2.4.0-mac-arm64.bin",
+      "parts": [
+        "monitor-2.4.0-mac-arm64.bin.001",
+        "monitor-2.4.0-mac-arm64.bin.002",
+        "monitor-2.4.0-mac-arm64.bin.003"
+      ],
+      "size": 117288030
+    },
+    "mac-x64": {
+      "name": "monitor-2.4.0-mac-x64.bin",
+      "parts": [
+        "monitor-2.4.0-mac-x64.bin.001",
+        "monitor-2.4.0-mac-x64.bin.002",
+        "monitor-2.4.0-mac-x64.bin.003"
+      ],
+      "size": 121432374
+    }
+  },
+  "publishedAt": "2026-12-16T23:39:36.267Z"
+}
